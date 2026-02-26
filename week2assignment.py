@@ -70,4 +70,5 @@ try:
     r.name = "X"
 except AttributeError:
     print("Cannot change rack name")
-        
+
+ 
